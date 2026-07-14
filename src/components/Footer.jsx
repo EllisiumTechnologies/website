@@ -79,9 +79,9 @@ const WavyBadge = ({ size = 130, delay = 0 }) => {
 
 /* ─── Marquee ───────────────────────────────────────────────────────────────── */
 const ITEMS = [
-  { block: "SEND AN EMAIL", italic: "hear from you" },
-  { block: "SEND AN EMAIL", italic: "I'm eager to" },
-  { block: "SEND AN EMAIL", italic: "hear from you" },
+  { block: "LET'S BUILD", italic: "something smart" },
+  { block: "LET'S BUILD", italic: "together" },
+  { block: "LET'S BUILD", italic: "something smart" },
 ];
 
 const MarqueeStrip = () => {
@@ -106,7 +106,7 @@ const MarqueeStrip = () => {
             {/* Main text content */}
             <div className="relative flex items-center gap-2">
               <span style={{ fontFamily: "Compacta" }} className="text-white text-[10rem] font-bold leading-none">
-                SEND AN EMAIL
+                LET'S BUILD
               </span>
               
               {/* Italic overlay text */}
@@ -116,7 +116,7 @@ const MarqueeStrip = () => {
                 animate={{ opacity: [0.7, 1, 0.7] }}
                 transition={{ duration: 3, repeat: Infinity }}
               >
-                {key % 2 === 0 ? "here for you" : "I'm eager to"}
+                {key % 2 === 0 ? "something smart" : "together"}
               </motion.span>
             </div>
             
@@ -248,7 +248,7 @@ const Footer = () => {
         <h2 style={{ fontFamily: "Compacta" }} className="text-4xl font-bold text-white mb-3">
           LET'S CONNECT
         </h2>
-        <p className="text-gray-300 text-sm mb-6">I'd love to hear from you. Send me a message!</p>
+        <p className="text-gray-300 text-sm mb-6">Have an interesting ML or DSA problem to solve? Let's talk!</p>
         <motion.a
           href="https://mail.google.com/mail/?view=cm&fs=1&to=manishkumar925657@gmail.com&su=Project%20Inquiry&body=Hi%20Manish%2C%0A%0AI%20would%20like%20to%20discuss%20a%20project%20opportunity%20with%20you.%0A%0ABest%20regards"
           target="_blank"
@@ -312,7 +312,7 @@ const Footer = () => {
 
         {/* Right */}
         <p className="text-[0.75rem] uppercase tracking-widest text-gray-400 leading-relaxed m-0 text-right" style={{ fontFamily: "'DM Sans',sans-serif" }}>
-          Purely Hand–Coded, With Love &amp; Passion<br />
+          Purely Hand–Coded, With Logic &amp; Passion<br />
           <motion.button 
             onClick={() => navigate('/tetris')}
             className="text-gray-400 underline hover:text-amber-400 bg-none border-none cursor-pointer p-0" 

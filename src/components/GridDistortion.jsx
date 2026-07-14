@@ -24,7 +24,7 @@ void main() {
   gl_FragColor = texture2D(uTexture, uv - 0.02 * offset.rg);
 }`;
 
-const GridDistortion = ({ grid = 15, mouse = 0.1, strength = 0.15, relaxation = 0.9, imageSrc, className = '', onImageLoaded }) => {
+const GridDistortion = ({ grid = 115, mouse = 0.1, strength = 0.15, relaxation = 0.9, imageSrc, className = '', onImageLoaded }) => {
   const [isMobile, setIsMobile] = useState(false);
   const [isLargeScreen, setIsLargeScreen] = useState(false);
   const containerRef = useRef(null);

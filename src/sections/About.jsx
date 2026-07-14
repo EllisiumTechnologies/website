@@ -4,7 +4,7 @@ import icon from '../assets/aster.svg'
 /* ─── constants ─────────────────────────────────── */
 const SCRAMBLE_CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%&";
 const QUOTE =
-  "I combine timeless design principles with cutting-edge technology to craft award-winning websites that resonate with a global audience.";
+  "I architect intelligent systems where algorithms meet engineering — from DSA problem-solving to building RAG pipelines, LangChain agents, and scalable full-stack applications that solve real-world problems.";
 
 /* ─── scramble util ──────────────────────────────── */
 function scramble(el, finalText, duration = 900) {
@@ -231,8 +231,8 @@ export default function About() {
         root?.querySelectorAll('.ph-divider').forEach(el => el.classList.add('go'));
         root?.querySelectorAll('.ph-qword').forEach(el => el.classList.add('go'));
         
-        scramble(caption1Ref.current, "I HAVE MADE MULTIPLE WEBSITES FOR DIFFERENT ORGANIZATIONS.", 900);
-        scramble(caption2Ref.current, "MY FORTE LIES IN TECH, BEAUTY, FASHION, FOOD, CRYPTO AND SAAS", 900);
+        scramble(caption1Ref.current, "I BUILD LANGCHAIN AGENTS & RAG PIPELINES FOR INTELLIGENT SYSTEMS.", 900);
+        scramble(caption2Ref.current, "MY EXPERTISE LIES IN DSA, ML, FULL-STACK DEV & SYSTEM DESIGN", 900);
       }, 50);
     } else {
       // Desktop: use IntersectionObserver
@@ -244,7 +244,7 @@ export default function About() {
           root?.querySelectorAll('.ph-fade').forEach(el => el.classList.add('go'));
           root?.querySelectorAll('.ph-divider').forEach(el => el.classList.add('go'));
           root?.querySelectorAll('.ph-qword').forEach(el => el.classList.add('go'));
-          setTimeout(() => scramble(caption1Ref.current, "I HAVE MAD MULTIPLE WEBSITES FOR DIFFERENT ORGANIZATIONS.", 900), 650);
+          setTimeout(() => scramble(caption1Ref.current, "I HAVE MADE MULTIPLE WEBSITES FOR DIFFERENT ORGANIZATIONS.", 900), 650);
           setTimeout(() => scramble(caption2Ref.current, "MY FORTE LIES IN TECH, BEAUTY, FASHION, FOOD, CRYPTO AND SAAS", 900), 820);
           obs.disconnect();
         }
@@ -386,7 +386,7 @@ export default function About() {
               style={{ transitionDelay:"0.5s" }}
             >
               <span style={{ fontSize: "11px", color:"#1a0a14", opacity:0.4, fontFamily: "PPEditorialNew" }}>◀</span>
-              <span style={{ fontFamily: "PPEditorialNew", letterSpacing:"0.25em", color:"#1a0a14", fontSize: "11px" }}>WHAT I DO</span>
+              <span style={{ fontFamily: "PPEditorialNew", letterSpacing:"0.25em", color:"#1a0a14", fontSize: "11px" }}>MY EXPERTISE</span>
               <span style={{ fontSize: "11px", color:"#1a0a14", opacity:0.4, fontFamily: "PPEditorialNew" }}>▶</span>
             </div>
 

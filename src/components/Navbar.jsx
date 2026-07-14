@@ -316,7 +316,7 @@ export default function Navbar() {
             className="hidden md:block font-medium uppercase"
             style={{ fontSize: '9px', letterSpacing: '0.32em', color: INK_MID }}
           >
-            Designer &amp; Developer
+            Designer &amp; Developer · ML Engineer
           </span>
 
           {/* Menu trigger */}

@@ -7,11 +7,15 @@ import useLenisSmoothScroll from './hooks/useLenisSmoothScroll'
 import Landing2 from './sections/Landing2'
 import LoadingScreen from './components/LoadingAnimation'
 
+
 // Lazy load heavy sections (below the fold)
 const About = lazy(() => import('./sections/About'))
 const Work = lazy(() => import('./sections/Work'))
 const MyPhilosophy = lazy(() => import('./sections/MyPhilosophy'))
 const WhatICanDo = lazy(() => import('./sections/WhatCan'))
+const Stats = lazy(() => import('./sections/Stats'))
+const Timeline = lazy(() => import('./sections/Timeline'))
+const DSASort = lazy(() => import('./sections/DSASort'))
 const RhythmTetris = lazy(() => import('./game/RhythmTetris'))
 
 // Fallback component for lazy-loaded sections
@@ -46,6 +50,20 @@ function PortfolioHome({ onImageLoaded }) {
       <Suspense fallback={<SectionFallback />}>
         <WhatICanDo />
       </Suspense>
+
+      <Suspense fallback={<SectionFallback />}>
+        <Stats />
+      </Suspense>
+{/* 
+      <Suspense fallback={<SectionFallback />}>
+        <Timeline />
+      </Suspense> */}
+
+      <Suspense fallback={<SectionFallback />}>
+        <DSASort />
+      </Suspense>
+      
+   
       
       <Footer />
     </div>

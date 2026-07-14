@@ -122,16 +122,16 @@ const Home = ({ onImageLoaded }) => {
               >
                 <h1 style={{ fontFamily: 'Compacta', letterSpacing: '0.001em' }} className='text-white text-7xl lg:text-[10vw] xl:text-[12vw] font-[#1A0A14] leading-none mb-2'>
                   <span>
-                    <AnimatedLetters text="I BUILD MODERN " delay={0} staggerDelay={0.04} rotateFrom={90} />
+                    <AnimatedLetters text="I SOLVE COMPLEX " delay={0} staggerDelay={0.04} rotateFrom={90} />
                   </span>
                   <br />
                   
                   <span className='text-[#1A0A14] ml-0 md:ml-140'>
-                    <AnimatedLetters text="WEBSITES" delay={0.4} staggerDelay={0.04} rotateFrom={90} />
+                    <AnimatedLetters text="PROBLEMS" delay={0.4} staggerDelay={0.04} rotateFrom={90} />
                   </span>
                   <br />
                   <span className='flex justify-end items-center underline'>
-                    <AnimatedLetters  text="THAT WORK" delay={0.7} staggerDelay={0.04} rotateFrom={90} />
+                    <AnimatedLetters  text="WITH CODE" delay={0.7} staggerDelay={0.04} rotateFrom={90} />
                   </span>
                 </h1>
               </motion.div>
@@ -151,7 +151,7 @@ const Home = ({ onImageLoaded }) => {
                 About
               </h3>
               <p style={{ fontFamily: 'PPEditorialNew', letterSpacing: '0.02em' }} className='text-white/70 text-sm max-w-md leading-relaxed'>
-                I'm a web developer focused on building modern, fast, and reliable websites. I care not only about how a site looks, but also about how it performs, scales, and feels. I make sure every project is built with attention to detail and long-term quality in mind.
+                I'm a software developer and ML engineer who thrives at the intersection of algorithms, scalable systems, and intelligent applications. From cracking DSA problems to building LangChain agents and RAG pipelines — I craft solutions that are elegant, efficient, and engineered to last.
               </p>
               <motion.a
                 whileHover={{ x: 5 }}
@@ -172,7 +172,7 @@ const Home = ({ onImageLoaded }) => {
         <div style={{ width: '100%', height: '50vh', position: 'relative', overflow: 'hidden' }} className='flex items-center justify-center bg-gradient-to-b from-gray-900 to-gray-800'>
           <GridDistortion
             imageSrc={bg23}
-            grid={40}
+            grid={120}
             mouse={0.06}
             strength={0.01}
             relaxation={0.6}
@@ -190,7 +190,7 @@ const Home = ({ onImageLoaded }) => {
               className='text-center'
             >
               <h1 style={{ fontFamily: 'Compacta', letterSpacing: '0.001em' }} className='text-white text-3xl sm:text-4xl font-bold leading-tight'>
-                <AnimatedLetters text="BUILD MODERN WEBSITES" delay={0} staggerDelay={0.04} rotateFrom={90} />
+                <AnimatedLetters text="SOLVE PROBLEMS WITH CODE" delay={0} staggerDelay={0.04} rotateFrom={90} />
               </h1>
             </motion.div>
           </div>
@@ -220,15 +220,15 @@ const Home = ({ onImageLoaded }) => {
             </h2>
             
             <h3 style={{ fontFamily: 'PPEditorialNew', letterSpacing: '0.1em' }} className='text-gray-700 text-xs uppercase tracking-widest mb-6 font-semibold'>
-              Web Developer
+              Developer · ML Engineer · DSA Enthusiast
             </h3>
 
             <p style={{ fontFamily: 'PPEditorialNew', letterSpacing: '0.02em' }} className='text-gray-600 text-sm leading-relaxed mb-6'>
-              I craft modern, fast, and reliable websites that not only look great but perform exceptionally well.
+              I craft intelligent systems — from algorithmic problem-solving to building RAG pipelines, LangChain agents, and scalable full-stack applications.
             </p>
 
             <p style={{ fontFamily: 'PPEditorialNew', letterSpacing: '0.02em' }} className='text-gray-500 text-xs leading-relaxed mb-8'>
-              I focus on attention to detail, scalability, and long-term quality in every project I build.
+              I focus on clean code, efficient algorithms, and building systems that scale — from DSA to machine learning.
             </p>
 
             <motion.a

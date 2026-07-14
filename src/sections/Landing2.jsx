@@ -56,8 +56,8 @@ const Landing2 = () => {
                 letterSpacing: "0.08em",
               }}
             >
-              ENGINEERING SCALABLE, HIGH-PERFORMANCE FRONTEND SYSTEMS WITH MODERN
-              WEB TECHNOLOGIES.
+              ENGINEERING ROBUST ALGORITHMS & INTELLIGENT SYSTEMS WITH MODERN
+              WEB TECHNOLOGIES AND MACHINE LEARNING.
             </p>
           </div>
 
@@ -84,8 +84,8 @@ const Landing2 = () => {
                 letterSpacing: "0.08em",
               }}
             >
-              I BUILD ROBUST, USER-CENTRIC INTERFACES THAT DRIVE BUSINESS IMPACT
-              AND GLOBAL REACH.
+              I BUILD LANGCHAIN AGENTS, RAG PIPELINES & FULL-STACK APPS
+              THAT SOLVE REAL-WORLD PROBLEMS AT SCALE.
             </p>
           </div>
         </div>
@@ -126,11 +126,11 @@ const Landing2 = () => {
                 >
                   <span className="italic text-gray-500">
                     I am a developer specializing
-                    <br />in scalable architectures
+                    <br />in algorithms & ML systems
                   </span>
                   <span className="text-[#1a0a14]">
                     {" "}
-                    driven <br /> by performance and precision
+                    driven <br /> by precision & intelligence
                   </span>
                 </p>
               </div>
@@ -160,10 +160,10 @@ const Landing2 = () => {
                   className="text-white text-[1.5rem] sm:text-[2rem] md:text-[2.4rem] leading-none text-center"
                 >
                   <span className="italic text-gray-500">
-                    crafting seamless digital experiences
+                    crafting intelligent systems & solving hard problems
                   </span>
                   <span className="text-[#1a0a14]">
-                    <br /> that balance usability, speed, and scalability
+                    <br /> that balance algorithms, scalability & impact
                   </span>
                 </p>
               </div>

@@ -4,46 +4,46 @@ import { useEffect, useRef, useState } from "react";
 const PILLARS = [
   {
     number: "01",
-    title: "ELEGANCE",
-    text: "Every pixel serves purpose. Simplicity is not the absence of complexity — it's the mastery of hiding it.",
-    tag: "Aesthetic Clarity",
+    title: "ALGORITHMS",
+    text: "Every problem has an optimal solution. I master the art of choosing the right data structure and algorithm to craft efficient, elegant code.",
+    tag: "DSA Mastery",
   },
   {
     number: "02",
-    title: "INNOVATION",
-    text: "Tomorrow's technology crafted with timeless principles. I build at the edge where tradition meets disruption.",
-    tag: "Forward Thinking",
+    title: "INTELLIGENCE",
+    text: "Building systems that think. From linear regression to LangChain agents, I engineer AI that solves real-world problems at scale.",
+    tag: "ML & AI",
   },
   {
     number: "03",
-    title: "AUTHENTICITY",
-    text: "Design rooted in truth. Every choice I make resonates with purpose — nothing arbitrary, everything intentional.",
-    tag: "Genuine Craft",
+    title: "CRAFT",
+    text: "Clean code is not just functional — it's a statement. Every line I write is intentional, maintainable, and built to last.",
+    tag: "Code Quality",
   },
   {
     number: "04",
-    title: "HARMONY",
-    text: "Form and function dance in perfect balance. The best experiences feel inevitable — as if they could not have been any other way.",
-    tag: "Unified Vision",
+    title: "SCALE",
+    text: "Systems that grow with demand. From database design to distributed architectures, I build for the next million users.",
+    tag: "System Design",
   },
 ];
 
 const STATS = [
-  { value: "6+", label: "Years of Craft" },
-  { value: "120+", label: "Projects Delivered" },
-  { value: "98%", label: "Client Retention" },
-  { value: "3×", label: "Award Finalist" },
+  { value: "500+", label: "DSA Problems" },
+  { value: "10+", label: "ML Projects" },
+  { value: "98%", label: "Code Quality" },
+  { value: "3×", label: "Hackathon Winner" },
 ];
 
 const PROCESS_STEPS = [
-  { step: "DISCOVER", desc: "Deep-dive into your world, audience, and ambitions." },
-  { step: "DEFINE", desc: "Crystallise the problem into a sharp design brief." },
-  { step: "DESIGN", desc: "Craft solutions with intentional beauty and purpose." },
-  { step: "DELIVER", desc: "Ship pixel-perfect work that performs in the wild." },
+  { step: "ANALYZE", desc: "Break down the problem. Identify constraints, edge cases, and optimal approaches." },
+  { step: "ARCHITECT", desc: "Design the system. Choose data structures, models, and frameworks that fit." },
+  { step: "BUILD", desc: "Write clean, efficient code. From algorithms to ML pipelines, every line matters." },
+  { step: "OPTIMIZE", desc: "Iterate and refine. Profile, test, and scale for production-grade performance." },
 ];
 
 const CORE_BELIEF =
-  "I craft experiences where beauty and purpose become inseparable. Design is the silent language between intention and emotion — spoken not in words, but in light, space, and form.";
+  "I believe in the power of algorithms to transform ideas into reality. Every line of code is a decision, every model a hypothesis, and every system a testament to the beauty of logical thinking meeting real-world impact.";
 
 /* ─── component ─────────────────────────────────── */
 export default function MyPhilosophy() {

@@ -1,11 +1,11 @@
 import { useEffect, useRef } from 'react';
 
 const SERVICES = [
-  { label: "WEB-DESIGN",    size: "clamp(62px,10.8vw,140px)" },
-  { label: "DEVELOPMENT",    size: "clamp(62px,10.8vw,140px)" },
-  { label: "DATABASE DESIGN",    size: "clamp(62px,10.8vw,140px)" },
-  { label: "ASSETS", size: "clamp(62px,10.8vw,140px)"  },
-  { label: "APP-DESIGN",     size: "clamp(62px,10.8vw,140px)" },
+  { label: "DSA & ALGORITHMS",    size: "clamp(62px,10.8vw,140px)" },
+  { label: "MACHINE LEARNING",    size: "clamp(62px,10.8vw,140px)" },
+  { label: "LANGCHAIN & RAG",    size: "clamp(62px,10.8vw,140px)" },
+  { label: "FULL-STACK DEV", size: "clamp(62px,10.8vw,140px)"  },
+  { label: "SYSTEM DESIGN",     size: "clamp(62px,10.8vw,140px)" },
 
 ];
 
@@ -299,7 +299,7 @@ export default function WhatICanDo() {
           className={`border-t border-[rgba(26,10,20,0.1)] overflow-hidden flex items-center relative z-20 ${window.innerWidth < 768 ? 'h-8 mt-5 px-4' : 'h-[38px] mt-8'}`}
         >
           <span className="wicdo-ticker-text pl-10" style={{ fontSize: window.innerWidth < 768 ? "9px" : "11px" }}>
-            I HAVE THE CONNECTIONS &amp; SKILLS TO UNDERSTAND YOUR VISION ✳ LET'S COLLABORATE AND SHIP YOUR PRODUCT TOGETHER ✳ WHETHER IT'S A STARTUP OR AN ENTERPRISE — I'LL MAKE IT WORK ✳ REACH OUT AND LET'S BUILD SOMETHING EXTRAORDINARY ✳ I HAVE THE CONNECTIONS &amp; SKILLS TO UNDERSTAND YOUR VISION ✳ LET'S COLLABORATE AND SHIP YOUR PRODUCT TOGETHER ✳ WHETHER IT'S A STARTUP OR AN ENTERPRISE — I'LL MAKE IT WORK ✳ REACH OUT AND LET'S BUILD SOMETHING EXTRAORDINARY ✳ I HAVE THE CONNECTIONS &amp; SKILLS TO UNDERSTAND YOUR VISION ✳ LET'S COLLABORATE AND SHIP YOUR PRODUCT TOGETHER ✳ WHETHER IT'S A STARTUP OR AN ENTERPRISE — I'LL MAKE IT WORK ✳ REACH OUT AND LET'S BUILD SOMETHING EXTRAORDINARY ✳
+            I BUILD LANGCHAIN AGENTS & RAG PIPELINES ✳ SOLVING DSA PROBLEMS DAILY ✳ BUILDING ML MODELS LIKE LINEAR REGRESSION & NLP ✳ CRAFTING FULL-STACK APPS WITH MODERN TECH ✳ I BUILD LANGCHAIN AGENTS & RAG PIPELINES ✳ SOLVING DSA PROBLEMS DAILY ✳ BUILDING ML MODELS LIKE LINEAR REGRESSION & NLP ✳ CRAFTING FULL-STACK APPS WITH MODERN TECH ✳ I BUILD LANGCHAIN AGENTS & RAG PIPELINES ✳ SOLVING DSA PROBLEMS DAILY ✳ BUILDING ML MODELS LIKE LINEAR REGRESSION & NLP ✳ CRAFTING FULL-STACK APPS WITH MODERN TECH ✳
           </span>
         </div>
       </section>
