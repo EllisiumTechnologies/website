@@ -3,7 +3,6 @@ import star from "../assets/star.svg";
 import { motion } from "framer-motion";
 
 import AnimatedPlus from "../components/animatedplus";
-import GridDistortion from "../components/GridDistortion";
 
 const EXPO = [0.22, 1, 0.36, 1];
 
@@ -56,7 +55,7 @@ const Landing2 = () => {
                 letterSpacing: "0.08em",
               }}
             >
-              ENGINEERING ROBUST ALGORITHMS & INTELLIGENT SYSTEMS WITH MODERN
+              ENGINEERING INTELLIGENT SYSTEMS WITH MODERN
               WEB TECHNOLOGIES AND MACHINE LEARNING.
             </p>
           </div>
@@ -126,7 +125,7 @@ const Landing2 = () => {
                 >
                   <span className="italic text-gray-500">
                     I am a developer specializing
-                    <br />in algorithms & ML systems
+                    <br />in ML systems & product engineering
                   </span>
                   <span className="text-[#1a0a14]">
                     {" "}
@@ -139,13 +138,11 @@ const Landing2 = () => {
               <div className="w-full md:h-1/2 relative flex justify-center items-center py-6 md:py-0">
                 <div className="h-px w-[90%] bg-gray-400 absolute top-[50%] rotate-155 z-1 left-[5%]"></div>
                 <div className="h-40 sm:h-56 md:h-75 w-1/2 sm:w-2/5 md:w-2/7 z-2 overflow-hidden rounded-lg">
-                  <GridDistortion
-                    imageSrc="https://images.unsplash.com/photo-1555421689-491a97ff2040?w=400&q=80"
-                    grid={20}
-                    mouse={0.12}
-                    strength={0.2}
-                    relaxation={0.88}
-                    className="h-full w-full"
+                  <img
+                    src="https://images.unsplash.com/photo-1555421689-491a97ff2040?w=400&q=80"
+                    alt="Abstract image of a digital workspace"
+                    loading="lazy"
+                    className="h-full w-full object-cover"
                   />
                 </div>
               </div>
@@ -163,7 +160,7 @@ const Landing2 = () => {
                     crafting intelligent systems & solving hard problems
                   </span>
                   <span className="text-[#1a0a14]">
-                    <br /> that balance algorithms, scalability & impact
+                    <br /> that balance scalability, clarity & impact
                   </span>
                 </p>
               </div>

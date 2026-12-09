@@ -275,6 +275,7 @@ export default function Navbar() {
       {/* ══ TOP BAR ══════════════════════════════════════════════ */}
       <motion.header
         className="fixed top-0 left-0 right-0 z-100"
+        style={{ isolation: 'isolate' }}
         initial={{ y: -60, opacity: 0 }}
         animate={{
           y: isHidden ? '-100%' : 0,
@@ -282,12 +283,27 @@ export default function Navbar() {
         }}
         transition={{ duration: 0.45, ease: EXPO }}
       >
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 z-0"
+          style={{
+            backgroundColor: 'rgba(255,255,255,0.38)',
+            backgroundImage: `
+              linear-gradient(180deg, rgba(255,255,255,0.62), rgba(255,255,255,0.24)),
+              radial-gradient(ellipse 180px 70px at 0% 0%, rgba(255,255,255,0.82), transparent 100%),
+              radial-gradient(ellipse 180px 70px at 100% 0%, rgba(255,255,255,0.72), transparent 100%)
+            `,
+            backdropFilter: 'blur(22px) saturate(1.6) brightness(1.05)',
+            WebkitBackdropFilter: 'blur(22px) saturate(1.6) brightness(1.05)',
+            borderBottom: '1px solid rgba(255,255,255,0.7)',
+            boxShadow: '0 8px 28px rgba(10,10,10,0.06), inset 0 1px rgba(255,255,255,0.85)',
+          }}
+        />
         {/* thin top line */}
-        <div style={{ height: '1px', backgroundColor: INK_FAINT }} />
+        <div className="relative z-10" style={{ height: '1px', backgroundColor: 'rgba(255,255,255,0.72)' }} />
 
         <div
-          className="flex items-center justify-between px-6 md:px-10 py-4"
-          style={{ backgroundColor: 'rgba(255,255,255,0)', backdropFilter: 'blur(12px)' }}
+          className="relative z-10 flex items-center justify-between px-6 md:px-10 py-4"
         >
           {/* Logo */}
           <Magnetic strength={0.18}>
@@ -352,7 +368,7 @@ export default function Navbar() {
         </div>
 
         {/* thin bottom border */}
-        <div style={{ height: '1px', backgroundColor: INK_FAINT }} />
+        <div className="relative z-10" style={{ height: '1px', backgroundColor: 'rgba(255,255,255,0.64)' }} />
       </motion.header>
 
       {/* ══ FULL-SCREEN PANEL ════════════════════════════════════ */}
@@ -467,7 +483,6 @@ export default function Navbar() {
                     <div className="flex gap-5">
                       <SocialLink label="Twitter"  href="https://x.com/manishkuma56415"                          delay={0.46} isOpen={isOpen} />
                       <SocialLink label="LinkedIn" href="https://www.linkedin.com/in/manish-kumar-765745317/"    delay={0.50} isOpen={isOpen} />
-                      <SocialLink label="GitHub"   href="https://github.com/Manish546-gif"                       delay={0.54} isOpen={isOpen} />
                     </div>
                   </div>
 

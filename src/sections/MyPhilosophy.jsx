@@ -4,9 +4,9 @@ import { useEffect, useRef, useState } from "react";
 const PILLARS = [
   {
     number: "01",
-    title: "ALGORITHMS",
-    text: "Every problem has an optimal solution. I master the art of choosing the right data structure and algorithm to craft efficient, elegant code.",
-    tag: "DSA Mastery",
+    title: "ENGINEERING",
+    text: "I design dependable software by understanding the product, choosing practical tools, and keeping implementations clear and maintainable.",
+    tag: "Software Craft",
   },
   {
     number: "02",
@@ -28,22 +28,15 @@ const PILLARS = [
   },
 ];
 
-const STATS = [
-  { value: "500+", label: "DSA Problems" },
-  { value: "10+", label: "ML Projects" },
-  { value: "98%", label: "Code Quality" },
-  { value: "3×", label: "Hackathon Winner" },
-];
-
 const PROCESS_STEPS = [
-  { step: "ANALYZE", desc: "Break down the problem. Identify constraints, edge cases, and optimal approaches." },
-  { step: "ARCHITECT", desc: "Design the system. Choose data structures, models, and frameworks that fit." },
-  { step: "BUILD", desc: "Write clean, efficient code. From algorithms to ML pipelines, every line matters." },
+  { step: "ANALYZE", desc: "Understand the product goals, constraints, and real-world requirements." },
+  { step: "ARCHITECT", desc: "Design the system. Choose models, architecture, and frameworks that fit." },
+  { step: "BUILD", desc: "Write clear, maintainable code. From applications to ML pipelines, every detail matters." },
   { step: "OPTIMIZE", desc: "Iterate and refine. Profile, test, and scale for production-grade performance." },
 ];
 
 const CORE_BELIEF =
-  "I believe in the power of algorithms to transform ideas into reality. Every line of code is a decision, every model a hypothesis, and every system a testament to the beauty of logical thinking meeting real-world impact.";
+  "I believe thoughtful engineering turns ideas into useful products. Every line of code is a decision, every model a hypothesis, and every system a testament to logical thinking meeting real-world impact.";
 
 /* ─── component ─────────────────────────────────── */
 export default function MyPhilosophy() {
@@ -52,7 +45,6 @@ export default function MyPhilosophy() {
   const [hoveredPillar, setHoveredPillar] = useState(null);
   const pillarsRef = useRef(null);
   const beliefRef = useRef(null);
-  const statsRef = useRef(null);
   const processRef = useRef(null);
 
   /* ── inject CSS ── */
@@ -178,30 +170,6 @@ export default function MyPhilosophy() {
       }
 
       /* ── stat items ── */
-      .phv3-stat {
-        opacity: 0;
-        transform: translateY(16px);
-        transition: opacity .5s ease calc(var(--si) * 80ms),
-                    transform .5s ease calc(var(--si) * 80ms);
-      }
-      .phv3-stats-visible .phv3-stat { opacity:1; transform:none; }
-
-      .phv3-stat-val {
-        fontFamily: PPEditorialNew;
-        font-size: 38px;
-        letter-spacing: 0.02em;
-        color: #1a0a14;
-        line-height: 1;
-      }
-      .phv3-stat-label {
-        fontFamily: PPEditorialNew;
-        font-size: 10px;
-        letter-spacing: 0.1em;
-        color: rgba(26,10,20,0.45);
-        margin-top: 4px;
-        text-transform: uppercase;
-      }
-
       /* ── process step ── */
       .phv3-step {
         display: flex; align-items: flex-start; gap: 14px;
@@ -302,9 +270,6 @@ export default function MyPhilosophy() {
         .phv3-pillar-desc {
           font-size: 12px;
         }
-        .phv3-stat-val {
-          font-size: 28px;
-        }
         .phv3-step {
           gap: 10px;
         }
@@ -342,10 +307,8 @@ export default function MyPhilosophy() {
         root?.querySelectorAll('.phv3-clip').forEach(el => el.classList.add('phv3-entered'));
         root?.querySelectorAll('.phv3-fadeup').forEach(el => el.classList.add('phv3-entered'));
         root?.querySelectorAll('.phv3-pillar').forEach(el => el.classList.add('phv3-entered'));
-        root?.querySelectorAll('.phv3-stat').forEach(el => el.classList.add('phv3-stats-visible'));
         root?.querySelectorAll('.phv3-step').forEach(el => el.classList.add('phv3-process-visible'));
         
-        if (statsRef.current) statsRef.current.classList.add("phv3-stats-visible");
         if (processRef.current) processRef.current.classList.add("phv3-process-visible");
         if (beliefRef.current) beliefRef.current.classList.add("phv3-belief-visible");
       }, 50);
@@ -367,10 +330,9 @@ export default function MyPhilosophy() {
         obs.observe(root);
       }
 
-      const o1 = observe(statsRef.current, "phv3-stats-visible");
-      const o2 = observe(processRef.current, "phv3-process-visible");
-      const o3 = observe(beliefRef.current, "phv3-belief-visible");
-      return () => { [o1,o2,o3].forEach(o => o?.disconnect()); };
+      const o1 = observe(processRef.current, "phv3-process-visible");
+      const o2 = observe(beliefRef.current, "phv3-belief-visible");
+      return () => { [o1,o2].forEach(o => o?.disconnect()); };
     }
   }, []);
 

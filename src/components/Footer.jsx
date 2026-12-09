@@ -248,7 +248,7 @@ const Footer = () => {
         <h2 style={{ fontFamily: "Compacta" }} className="text-4xl font-bold text-white mb-3">
           LET'S CONNECT
         </h2>
-        <p className="text-gray-300 text-sm mb-6">Have an interesting ML or DSA problem to solve? Let's talk!</p>
+        <p className="text-gray-300 text-sm mb-6">Have an interesting ML or software project? Let's talk!</p>
         <motion.a
           href="https://mail.google.com/mail/?view=cm&fs=1&to=manishkumar925657@gmail.com&su=Project%20Inquiry&body=Hi%20Manish%2C%0A%0AI%20would%20like%20to%20discuss%20a%20project%20opportunity%20with%20you.%0A%0ABest%20regards"
           target="_blank"
@@ -268,12 +268,11 @@ const Footer = () => {
           <div className="flex flex-col gap-3 md:gap-4">
             <SocialLink num={1} label="Twitter" href="https://x.com/manishkuma56415" delay={0.1} />
             <SocialLink num={2} label="Linked In" href="https://www.linkedin.com/in/manish-kumar-765745317/" delay={0.15} />
-            <SocialLink num={3} label="GitHub" href="https://github.com/Manish546-gif" delay={0.2} />
           </div>
           <div className="flex flex-col gap-3">
-            <SocialLink num={4} label="Home" href="#home" delay={0.2} />
-            <SocialLink num={5} label="About" href="#about" delay={0.25} />
-            <SocialLink num={6} label="Work" href="#work" delay={0.3} />
+            <SocialLink num={3} label="Home" href="#home" delay={0.2} />
+            <SocialLink num={4} label="About" href="#about" delay={0.25} />
+            <SocialLink num={5} label="Work" href="#work" delay={0.3} />
           </div>
         </div>
 

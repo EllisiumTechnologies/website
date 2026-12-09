@@ -5,15 +5,6 @@ import tailwindcss from '@tailwindcss/vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  server: {
-    proxy: {
-      '/api/leetcode': {
-        target: 'https://leetcode.com',
-        changeOrigin: true,
-        rewrite: (path) => path.replace(/^\/api\/leetcode/, '/graphql'),
-      },
-    },
-  },
   build: {
     chunkSizeWarningLimit: 750,
     target: 'esnext',

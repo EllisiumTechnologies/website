@@ -1,6 +1,6 @@
 import React from 'react'
 import { motion } from 'framer-motion'
-import GridDistortion from '../components/GridDistortion'
+import { useRef, useState } from 'react'
 import bg23 from '../assets/homelanding.jpg'
 
 const EXPO = [0.22, 1, 0.36, 1]
@@ -93,19 +93,87 @@ const ShuffleLetters = ({
   )
 }
 
+function PondRippleImage({ src, onLoad, className = '' }) {
+  const [ripples, setRipples] = useState([])
+  const [bounds, setBounds] = useState({ width: 1, height: 1 })
+  const lastRippleAt = useRef(0)
+  const nextRippleId = useRef(0)
+
+  const addRipple = (event) => {
+    if (event.pointerType === 'touch') return
+
+    const now = performance.now()
+    if (now - lastRippleAt.current < 180) return
+    lastRippleAt.current = now
+
+    const rect = event.currentTarget.getBoundingClientRect()
+    const width = Math.max(rect.width, 1)
+    const height = Math.max(rect.height, 1)
+    setBounds({ width, height })
+    setRipples((current) => [
+      ...current.slice(-4),
+      { id: nextRippleId.current++, x: event.clientX - rect.left, y: event.clientY - rect.top },
+    ])
+  }
+
+  const removeRipple = (id) => {
+    setRipples((current) => current.filter((ripple) => ripple.id !== id))
+  }
+
+  return (
+    <div className={`relative overflow-hidden ${className}`} onPointerMove={addRipple}>
+      <img
+        src={src}
+        alt=""
+        aria-hidden="true"
+        onLoad={onLoad}
+        className="absolute inset-0 h-full w-full object-cover"
+      />
+      <svg
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 h-full w-full"
+        viewBox={`0 0 ${bounds.width} ${bounds.height}`}
+        preserveAspectRatio="none"
+      >
+        {ripples.map((ripple) => (
+          <g key={ripple.id}>
+            <motion.circle
+              cx={ripple.x}
+              cy={ripple.y}
+              fill="none"
+              stroke="rgba(255,255,255,0.7)"
+              strokeWidth="1.2"
+              initial={{ r: 3, opacity: 0.45 }}
+              animate={{ r: 48, opacity: 0 }}
+              transition={{ duration: 1.25, ease: 'easeOut' }}
+            />
+            <motion.circle
+              cx={ripple.x}
+              cy={ripple.y}
+              fill="none"
+              stroke="rgba(255,220,230,0.55)"
+              strokeWidth="1"
+              initial={{ r: 2, opacity: 0.35 }}
+              animate={{ r: 68, opacity: 0 }}
+              transition={{ duration: 1.3, delay: 0.14, ease: 'easeOut' }}
+              onAnimationComplete={() => removeRipple(ripple.id)}
+            />
+          </g>
+        ))}
+      </svg>
+    </div>
+  )
+}
+
 const Home = ({ onImageLoaded }) => {
   return (
     <div id='home' className='w-full bg-white'>
       {/* DESKTOP VERSION */}
       <div className='hidden md:block' style={{ width: '100%', minHeight: 'min(100vh, 600px)', height: '100vh', position: 'relative', overflow: 'hidden' }}>
-        <GridDistortion
-          imageSrc={bg23}
-          grid={70}
-          mouse={0.08}
-          strength={0.12}
-          relaxation={0.9}
-          className="custom-class"
-          onImageLoaded={onImageLoaded}
+        <PondRippleImage
+          src={bg23}
+          onLoad={onImageLoaded}
+          className="absolute inset-0 h-full w-full object-cover"
         />
         
         {/* Hero Text Overlay */}
@@ -151,7 +219,7 @@ const Home = ({ onImageLoaded }) => {
                 About
               </h3>
               <p style={{ fontFamily: 'PPEditorialNew', letterSpacing: '0.02em' }} className='text-white/70 text-sm max-w-md leading-relaxed'>
-                I'm a software developer and ML engineer who thrives at the intersection of algorithms, scalable systems, and intelligent applications. From cracking DSA problems to building LangChain agents and RAG pipelines — I craft solutions that are elegant, efficient, and engineered to last.
+                I'm a software developer and ML engineer who builds scalable systems and intelligent applications. From LangChain agents and RAG pipelines to full-stack products — I craft solutions that are thoughtful, efficient, and engineered to last.
               </p>
               <motion.a
                 whileHover={{ x: 5 }}
@@ -170,14 +238,10 @@ const Home = ({ onImageLoaded }) => {
       <div className='md:hidden w-full'>
         {/* Mobile Hero Background */}
         <div style={{ width: '100%', height: '50vh', position: 'relative', overflow: 'hidden' }} className='flex items-center justify-center bg-gradient-to-b from-gray-900 to-gray-800'>
-          <GridDistortion
-            imageSrc={bg23}
-            grid={120}
-            mouse={0.06}
-            strength={0.01}
-            relaxation={0.6}
-            className="custom-class"
-            onImageLoaded={onImageLoaded}
+          <PondRippleImage
+            src={bg23}
+            onLoad={onImageLoaded}
+            className="absolute inset-0 h-full w-full object-cover"
           />
           
           {/* Mobile Hero Text - Centered & Simpler */}
@@ -220,15 +284,15 @@ const Home = ({ onImageLoaded }) => {
             </h2>
             
             <h3 style={{ fontFamily: 'PPEditorialNew', letterSpacing: '0.1em' }} className='text-gray-700 text-xs uppercase tracking-widest mb-6 font-semibold'>
-              Developer · ML Engineer · DSA Enthusiast
+              Developer · ML Engineer · AI Builder
             </h3>
 
             <p style={{ fontFamily: 'PPEditorialNew', letterSpacing: '0.02em' }} className='text-gray-600 text-sm leading-relaxed mb-6'>
-              I craft intelligent systems — from algorithmic problem-solving to building RAG pipelines, LangChain agents, and scalable full-stack applications.
+              I craft intelligent systems — from building RAG pipelines and LangChain agents to creating scalable full-stack applications.
             </p>
 
             <p style={{ fontFamily: 'PPEditorialNew', letterSpacing: '0.02em' }} className='text-gray-500 text-xs leading-relaxed mb-8'>
-              I focus on clean code, efficient algorithms, and building systems that scale — from DSA to machine learning.
+              I focus on clean code, thoughtful engineering, and building systems that scale — from machine learning to full-stack development.
             </p>
 
             <motion.a

@@ -4,7 +4,7 @@ import icon from '../assets/aster.svg'
 /* ─── constants ─────────────────────────────────── */
 const SCRAMBLE_CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%&";
 const QUOTE =
-  "I architect intelligent systems where algorithms meet engineering — from DSA problem-solving to building RAG pipelines, LangChain agents, and scalable full-stack applications that solve real-world problems.";
+  "I architect intelligent systems that bring engineering and machine learning together — building RAG pipelines, LangChain agents, and scalable full-stack applications that solve real-world problems.";
 
 /* ─── scramble util ──────────────────────────────── */
 function scramble(el, finalText, duration = 900) {
@@ -232,7 +232,7 @@ export default function About() {
         root?.querySelectorAll('.ph-qword').forEach(el => el.classList.add('go'));
         
         scramble(caption1Ref.current, "I BUILD LANGCHAIN AGENTS & RAG PIPELINES FOR INTELLIGENT SYSTEMS.", 900);
-        scramble(caption2Ref.current, "MY EXPERTISE LIES IN DSA, ML, FULL-STACK DEV & SYSTEM DESIGN", 900);
+        scramble(caption2Ref.current, "MY EXPERTISE LIES IN ML, FULL-STACK DEVELOPMENT & SYSTEM DESIGN", 900);
       }, 50);
     } else {
       // Desktop: use IntersectionObserver

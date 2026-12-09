@@ -11,8 +11,8 @@ const TIMELINE_DATA = [
   },
   {
     year: "2021",
-    title: "DSA Deep Dive",
-    desc: "Grinding arrays, trees, graphs. Built foundation in algorithms and data structures.",
+    title: "First Software Projects",
+    desc: "Explored programming fundamentals and began building software.",
     icon: "{}",
     color: "#3b82f6",
   },
@@ -40,7 +40,7 @@ const TIMELINE_DATA = [
   {
     year: "2025",
     title: "Full-Stack + ML",
-    desc: "Deploying intelligent systems end-to-end. DSA daily, building products.",
+    desc: "Deploying intelligent systems end-to-end and shipping full-stack products.",
     icon: "∞",
     color: "#f97316",
   },
