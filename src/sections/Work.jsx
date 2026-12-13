@@ -1,34 +1,84 @@
 import img1 from "../assets/project1img1.png";
-import img4 from "../assets/project2img1.png";
-import img6 from "../assets/project3img1.png";
+import img2 from "../assets/project2img1.png";
+import img3 from "../assets/project-amanfx.png";
+import img4 from "../assets/project-dottodesign.png";
+import img5 from "../assets/project-chetrikarayz.png";
+import img6 from "../assets/project-vachi.png";
+import img7 from "../assets/project3img1.png";
+import img8 from "../assets/project-harah.png";
 
 const PROJECTS = [
   {
     number: "01",
-    name: "1Earth Properties",
-    category: "Modern Real Estate Platform",
+    name: "One Earth Properties",
+    category: "Real Estate & Land Development",
     description:
-      "A real estate platform built for clarity, with a considered approach to property discovery.",
+      "A Pune-based real estate developer specializing in nature-integrated farmhouse plots and second-home developments including Breezy Heights and Wondertown.",
     image: img1,
     url: "https://oneearthproperties.co.in/",
   },
   {
     number: "02",
-    name: "Auremont",
-    category: "Narrative-Driven Real Estate",
+    name: "Aurémont Developers",
+    category: "Luxury Real Estate",
     description:
-      "A digital home for developments presented through story, detail, and a distinct visual identity.",
-    image: img4,
-    url: "https://auremont.vercel.app/",
+      "A design-driven luxury real estate brand focused on architectural restraint, timeless craftsmanship, and curated residential developments.",
+    image: img2,
+    url: "https://www.auremontdevelopers.com/",
   },
   {
     number: "03",
-    name: "Learnkins",
+    name: "AmanFX Media",
+    category: "SaaS & Digital Commerce",
+    description:
+      "An independent post-production store offering After Effects plugins, motion graphics presets, and high-resolution sound effect libraries built for working editors.",
+    image: img3,
+    url: "https://www.amanfxmedia.com/",
+  },
+  {
+    number: "04",
+    name: "DotToDesign",
+    category: "Creative & Brand Studio",
+    description:
+      "A global brand studio delivering strategy, engineered visual identities, web experiences, and scalable design systems for startups and brands.",
+    image: img4,
+    url: "https://www.dot-todesign.com/",
+  },
+  {
+    number: "05",
+    name: "Chetrika Rayz",
+    category: "IoT & Power Grid Engineering",
+    description:
+      "Indigenous hardware and cloud software for power utilities featuring automated phase swapping, real-time transformer telemetry, and predictive grid analytics.",
+    image: img5,
+    url: "https://www.chetrikarayz.in/",
+  },
+  {
+    number: "06",
+    name: "Vachi",
+    category: "AI & Speech-to-Text",
+    description:
+      "A railway communication transcription platform built for Ajmer Division Railways to record, transcribe, and review loco pilot calls through role-based station dashboards.",
+    image: img6,
+    url: "https://vachi.ethirealtechnologies.in/",
+  },
+  {
+    number: "07",
+    name: "LearnKins",
     category: "Interactive Learning Platform",
     description:
-      "A playful learning experience that makes progress visible for children and their families.",
-    image: img6,
+      "A gamified educational platform combining subjects, flashcards, games, and quizzes into an engaging learning experience for young students.",
+    image: img7,
     url: "https://learnkins.com/",
+  },
+  {
+    number: "08",
+    name: "Harah",
+    category: "Fashion & E-Commerce",
+    description:
+      "An independent Rajasthan-based unisex streetwear label focused on polyester-free cotton and linen apparel with an editorial storefront and order tracking.",
+    image: img8,
+    url: "https://harah.in/",
   },
 ];
 
@@ -81,15 +131,17 @@ function ProjectCard({ project, featured = false }) {
           </p>
         </div>
 
-        <a
-          href={project.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-8 inline-flex w-fit items-center gap-3 border-b border-[#1a0a14]/30 pb-2 text-xs uppercase tracking-[0.16em] text-[#1a0a14] transition-colors hover:border-[#d4607a] hover:text-[#d4607a]"
-        >
-          Visit project
-          <span aria-hidden="true">↗</span>
-        </a>
+        {project.url ? (
+          <a
+            href={project.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-8 inline-flex w-fit items-center gap-3 border-b border-[#1a0a14]/30 pb-2 text-xs uppercase tracking-[0.16em] text-[#1a0a14] transition-colors hover:border-[#d4607a] hover:text-[#d4607a]"
+          >
+            Visit project
+            <span aria-hidden="true">↗</span>
+          </a>
+        ) : null}
       </div>
     </article>
   );
@@ -105,7 +157,7 @@ export default function Work() {
         <header className="mb-10 flex flex-col gap-6 border-b border-[#1a0a14]/15 pb-8 md:mb-14 md:flex-row md:items-end md:justify-between">
           <div>
             <p className="mb-4 text-[10px] uppercase tracking-[0.24em] text-[#d4607a]">
-              Selected work · 2024—2026
+              Selected projects &amp; initiatives
             </p>
             <h2
               className="text-6xl leading-[0.82] md:text-8xl"
@@ -117,8 +169,8 @@ export default function Work() {
             </h2>
           </div>
           <p className="max-w-sm text-sm leading-6 text-[#1a0a14]/65">
-            A selection of digital experiences shaped around the people who use
-            them—from property discovery to playful learning.
+            A selection of client solutions and proprietary initiatives—spanning AI
+            transcription, commerce platforms, IoT kits and hardware services.
           </p>
         </header>
 

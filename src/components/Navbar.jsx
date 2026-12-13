@@ -1,5 +1,5 @@
 /**
- * NAVBAR — Manish Kumar Portfolio
+ * NAVBAR — Ellisium Technologies
  * Redesigned: smaller links, vertical image marquee (right panel), new clip animation
  */
 
@@ -265,7 +265,7 @@ export default function Navbar() {
 
   const LINKS = [
     { index: '01', label: 'Home',    sub: 'Start here',        id: 'home'    },
-    { index: '02', label: 'About',   sub: 'Who I am',          id: 'about'   },
+    { index: '02', label: 'About',   sub: 'Who we are',        id: 'about'   },
     { index: '03', label: 'Works',   sub: 'Selected projects', id: 'work'    },
     { index: '04', label: 'Contact', sub: "Let's talk",        id: 'contact' },
   ]
@@ -322,7 +322,7 @@ export default function Navbar() {
                   textTransform: 'uppercase',
                 }}
               >
-                Manish<span style={{ fontStyle: 'italic', fontWeight: 400, marginLeft: 6 }}>Kumar</span>
+                Ellisium<span style={{ fontStyle: 'italic', fontWeight: 400, marginLeft: 6 }}>Technologies</span>
               </span>
             </button>
           </Magnetic>
@@ -332,7 +332,7 @@ export default function Navbar() {
             className="hidden md:block font-medium uppercase"
             style={{ fontSize: '9px', letterSpacing: '0.32em', color: INK_MID }}
           >
-            Designer &amp; Developer · ML Engineer
+            Consulting &amp; Development · Software, AI &amp; IoT
           </span>
 
           {/* Menu trigger */}
@@ -415,7 +415,7 @@ export default function Navbar() {
               }}
               aria-hidden
             >
-              MK
+              ET
             </div>
 
             {/* ── divider under top bar ────────────────────────── */}
@@ -464,25 +464,26 @@ export default function Navbar() {
                         transition={{ duration: 2, repeat: Infinity, ease: 'easeInOut' }}
                       />
                       <span className="font-bold uppercase" style={{ fontSize: '9px', letterSpacing: '0.24em', color: INK }}>
-                        Available for work
+                        Available for projects
                       </span>
                     </div>
                     <a
-                      href="mailto:manishkumar925657@gmail.com"
+                      href="https://ellisiumtechnologies.in"
+                      target="_blank"
+                      rel="noopener noreferrer"
                       style={{ fontSize: '11px', color: INK_MID, letterSpacing: '0.08em' }}
                     >
-                      manishkumar925657@gmail.com
+                      ellisiumtechnologies.in
                     </a>
                   </div>
 
                   {/* socials */}
                   <div className="flex flex-col gap-2">
                     <span className="font-bold uppercase" style={{ fontSize: '8px', letterSpacing: '0.21em', color: INK_MID }}>
-                      Follow
+                      Connect
                     </span>
                     <div className="flex gap-5">
-                      <SocialLink label="Twitter"  href="https://x.com/manishkuma56415"                          delay={0.46} isOpen={isOpen} />
-                      <SocialLink label="LinkedIn" href="https://www.linkedin.com/in/manish-kumar-765745317/"    delay={0.50} isOpen={isOpen} />
+                      <SocialLink label="Website"  href="https://ellisiumtechnologies.in" delay={0.46} isOpen={isOpen} />
                     </div>
                   </div>
 

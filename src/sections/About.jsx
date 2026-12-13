@@ -4,7 +4,7 @@ import icon from '../assets/aster.svg'
 /* ─── constants ─────────────────────────────────── */
 const SCRAMBLE_CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%&";
 const QUOTE =
-  "I architect intelligent systems that bring engineering and machine learning together — building RAG pipelines, LangChain agents, and scalable full-stack applications that solve real-world problems.";
+  "Ellisium Technologies designs, builds and delivers practical technology solutions — spanning custom software, web and mobile apps, SaaS platforms, AI-enabled systems, IoT solutions and hardware–software integration.";
 
 /* ─── scramble util ──────────────────────────────── */
 function scramble(el, finalText, duration = 900) {
@@ -231,8 +231,8 @@ export default function About() {
         root?.querySelectorAll('.ph-divider').forEach(el => el.classList.add('go'));
         root?.querySelectorAll('.ph-qword').forEach(el => el.classList.add('go'));
         
-        scramble(caption1Ref.current, "I BUILD LANGCHAIN AGENTS & RAG PIPELINES FOR INTELLIGENT SYSTEMS.", 900);
-        scramble(caption2Ref.current, "MY EXPERTISE LIES IN ML, FULL-STACK DEVELOPMENT & SYSTEM DESIGN", 900);
+        scramble(caption1Ref.current, "THREE-PERSON FULL-STACK TEAM WITH ~10 PROJECTS DELIVERED.", 900);
+        scramble(caption2Ref.current, "SOFTWARE, AI, IOT, CLOUD, CONSULTING & HARDWARE SERVICES.", 900);
       }, 50);
     } else {
       // Desktop: use IntersectionObserver
@@ -244,8 +244,8 @@ export default function About() {
           root?.querySelectorAll('.ph-fade').forEach(el => el.classList.add('go'));
           root?.querySelectorAll('.ph-divider').forEach(el => el.classList.add('go'));
           root?.querySelectorAll('.ph-qword').forEach(el => el.classList.add('go'));
-          setTimeout(() => scramble(caption1Ref.current, "I HAVE MADE MULTIPLE WEBSITES FOR DIFFERENT ORGANIZATIONS.", 900), 650);
-          setTimeout(() => scramble(caption2Ref.current, "MY FORTE LIES IN TECH, BEAUTY, FASHION, FOOD, CRYPTO AND SAAS", 900), 820);
+          setTimeout(() => scramble(caption1Ref.current, "THREE-PERSON FULL-STACK TEAM WITH ~10 PROJECTS DELIVERED.", 900), 650);
+          setTimeout(() => scramble(caption2Ref.current, "SOFTWARE, AI, IOT, CLOUD, CONSULTING & HARDWARE SERVICES.", 900), 820);
           obs.disconnect();
         }
       }, { threshold: 0.12 });
@@ -299,7 +299,7 @@ export default function About() {
                   className={`ph-chars-wrap ${entered ? "ph-chars-go" : ""}`}
                   style={{ fontFamily:"Compacta", color:"#1a0a14", fontSize:"clamp(100px,12vw,260px)", lineHeight:0.88, display:"block" ,fontWeight:700}}
                 >
-                  {splitChars("CRAFTING", 0)}
+                  {splitChars("BUILDING", 0)}
                 </div>
                 <div 
                   className={`ph-italic-clip ${entered ? "ph-italic-go" : ""}`}
@@ -309,17 +309,17 @@ export default function About() {
                      pointerEvents:"none", transitionDelay: "0.3s",
                   }}
                 >
-                  for Visionary
+                  for Businesses
                 </div>
               </div>
 
-              {/* LEGACIES */}
+              {/* SYSTEMS */}
               <div data-depth="0.35" style={{ position:"relative", display:"inline-block", width:"100%", marginTop:"-0.04em" }}>
                 <div
                   className={`${entered ? "ph-chars-go" : ""}`}
                   style={{ fontFamily:"Compacta", color:"#1a0a14", fontSize:"clamp(100px,14vw,220px)", lineHeight:0.88, display:"block" ,fontWeight:600 }}
                 >
-                  {splitChars("LEGACIES", 8)}
+                  {splitChars("SYSTEMS", 8)}
                 </div>
                 <div
                   className={`ph-italic-clip ${entered ? "ph-italic-go" : ""}`}
@@ -329,7 +329,7 @@ export default function About() {
                      pointerEvents:"none", transitionDelay: "0.3s",
                   }}
                 >
-                  brands
+                  that last
                 </div>
               </div>
             </div>
@@ -351,7 +351,7 @@ export default function About() {
               style={{ transitionDelay:"1.15s" }}
             >
               <span style={{ fontFamily: "PPEditorialNew", letterSpacing:"0.15em", fontSize:13, color:"#1a0a14", fontWeight:500 }}>
-                MY PHILOSOPHY
+                OUR PHILOSOPHY
               </span>
               <button 
                 ref={btnRef} 
@@ -386,7 +386,7 @@ export default function About() {
               style={{ transitionDelay:"0.5s" }}
             >
               <span style={{ fontSize: "11px", color:"#1a0a14", opacity:0.4, fontFamily: "PPEditorialNew" }}>◀</span>
-              <span style={{ fontFamily: "PPEditorialNew", letterSpacing:"0.25em", color:"#1a0a14", fontSize: "11px" }}>MY EXPERTISE</span>
+              <span style={{ fontFamily: "PPEditorialNew", letterSpacing:"0.25em", color:"#1a0a14", fontSize: "11px" }}>OUR EXPERTISE</span>
               <span style={{ fontSize: "11px", color:"#1a0a14", opacity:0.4, fontFamily: "PPEditorialNew" }}>▶</span>
             </div>
 

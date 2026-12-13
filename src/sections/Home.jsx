@@ -190,16 +190,16 @@ const Home = ({ onImageLoaded }) => {
               >
                 <h1 style={{ fontFamily: 'Compacta', letterSpacing: '0.001em' }} className='text-white text-7xl lg:text-[10vw] xl:text-[12vw] font-[#1A0A14] leading-none mb-2'>
                   <span>
-                    <AnimatedLetters text="I SOLVE COMPLEX " delay={0} staggerDelay={0.04} rotateFrom={90} />
+                    <AnimatedLetters text="ENGINEERING " delay={0} staggerDelay={0.04} rotateFrom={90} />
                   </span>
                   <br />
                   
                   <span className='text-[#1A0A14] ml-0 md:ml-140'>
-                    <AnimatedLetters text="PROBLEMS" delay={0.4} staggerDelay={0.04} rotateFrom={90} />
+                    <AnimatedLetters text="TECHNOLOGY." delay={0.4} staggerDelay={0.04} rotateFrom={90} />
                   </span>
                   <br />
                   <span className='flex justify-end items-center underline'>
-                    <AnimatedLetters  text="WITH CODE" delay={0.7} staggerDelay={0.04} rotateFrom={90} />
+                    <AnimatedLetters  text="POSSIBILITIES." delay={0.7} staggerDelay={0.04} rotateFrom={90} />
                   </span>
                 </h1>
               </motion.div>
@@ -219,11 +219,11 @@ const Home = ({ onImageLoaded }) => {
                 About
               </h3>
               <p style={{ fontFamily: 'PPEditorialNew', letterSpacing: '0.02em' }} className='text-white/70 text-sm max-w-md leading-relaxed'>
-                I'm a software developer and ML engineer who builds scalable systems and intelligent applications. From LangChain agents and RAG pipelines to full-stack products — I craft solutions that are thoughtful, efficient, and engineered to last.
+                Ellisium Technologies is a technology consulting and software development company that designs, builds and delivers practical technology solutions for businesses, startups, institutions and individuals — across custom software, AI, IoT and cloud infrastructure.
               </p>
               <motion.a
                 whileHover={{ x: 5 }}
-                href="#"
+                href="#about"
                 style={{ fontFamily: 'PPEditorialNew', letterSpacing: '0.08em' }}
                 className='text-green-400 text-sm tracking-widest inline-block mt-6 hover:text-green-300 transition-colors pointer-events-auto'
               >
@@ -254,7 +254,7 @@ const Home = ({ onImageLoaded }) => {
               className='text-center'
             >
               <h1 style={{ fontFamily: 'Compacta', letterSpacing: '0.001em' }} className='text-white text-3xl sm:text-4xl font-bold leading-tight'>
-                <AnimatedLetters text="SOLVE PROBLEMS WITH CODE" delay={0} staggerDelay={0.04} rotateFrom={90} />
+                <AnimatedLetters text="ENGINEERING TECHNOLOGY. BUILDING POSSIBILITIES." delay={0} staggerDelay={0.04} rotateFrom={90} />
               </h1>
             </motion.div>
           </div>
@@ -280,19 +280,19 @@ const Home = ({ onImageLoaded }) => {
             viewport={{ once: true }}
           >
             <h2 style={{ fontFamily: 'Compacta', letterSpacing: '0.001em' }} className='text-black text-2xl font-bold mb-4 leading-tight'>
-              Hey, I'm <span className='text-black'>Manish</span>
+              Ellisium <span className='text-black'>Technologies</span>
             </h2>
             
             <h3 style={{ fontFamily: 'PPEditorialNew', letterSpacing: '0.1em' }} className='text-gray-700 text-xs uppercase tracking-widest mb-6 font-semibold'>
-              Developer · ML Engineer · AI Builder
+              Software · AI · IoT · Engineering
             </h3>
 
             <p style={{ fontFamily: 'PPEditorialNew', letterSpacing: '0.02em' }} className='text-gray-600 text-sm leading-relaxed mb-6'>
-              I craft intelligent systems — from building RAG pipelines and LangChain agents to creating scalable full-stack applications.
+              Ellisium Technologies designs, builds and delivers practical technology solutions for businesses, startups, institutions and individuals.
             </p>
 
             <p style={{ fontFamily: 'PPEditorialNew', letterSpacing: '0.02em' }} className='text-gray-500 text-xs leading-relaxed mb-8'>
-              I focus on clean code, thoughtful engineering, and building systems that scale — from machine learning to full-stack development.
+              From problem definition and technical planning through development, deployment and ongoing support — across custom software, AI, IoT and cloud infrastructure.
             </p>
 
             <motion.a
@@ -306,7 +306,7 @@ const Home = ({ onImageLoaded }) => {
               style={{ fontFamily: 'PPEditorialNew', letterSpacing: '0.08em' }}
               className='bg-black text-white text-xs font-semibold py-3 px-6 rounded-full inline-block hover:bg-gray-800 transition-colors pointer-events-auto uppercase'
             >
-              Explore My Work ↗
+              Explore Our Work ↗
             </motion.a>
           </motion.div>
         </div>

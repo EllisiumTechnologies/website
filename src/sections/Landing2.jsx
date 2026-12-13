@@ -55,8 +55,8 @@ const Landing2 = () => {
                 letterSpacing: "0.08em",
               }}
             >
-              ENGINEERING INTELLIGENT SYSTEMS WITH MODERN
-              WEB TECHNOLOGIES AND MACHINE LEARNING.
+              TECHNOLOGY CONSULTING &amp; DEVELOPMENT FOR
+              BUSINESSES, STARTUPS, INSTITUTIONS &amp; INDIVIDUALS.
             </p>
           </div>
 
@@ -68,7 +68,7 @@ const Landing2 = () => {
                 className="text-[#1a0a14] text-5xl sm:text-[4rem] md:text-[6rem]"
                 style={{ fontFamily: "FleurDeLeah" }}
               >
-                MK
+                ET
               </h1>
               <img className="h-9 md:h-9 w-9 md:w-9 rotate-star rounded-lg" src={star} alt="" />
             </div>
@@ -83,8 +83,8 @@ const Landing2 = () => {
                 letterSpacing: "0.08em",
               }}
             >
-              I BUILD LANGCHAIN AGENTS, RAG PIPELINES & FULL-STACK APPS
-              THAT SOLVE REAL-WORLD PROBLEMS AT SCALE.
+              CUSTOM SOFTWARE, AI, IOT, CLOUD INFRASTRUCTURE
+              &amp; HARDWARE–SOFTWARE INTEGRATION.
             </p>
           </div>
         </div>
@@ -99,7 +99,7 @@ const Landing2 = () => {
                   style={{ fontFamily: "PPEditorialNew" }}
                   className="text-gray-900 text-sm font-medium"
                 >
-                  About me
+                  About us
                 </h2>
               </div>
             </div>
@@ -124,12 +124,12 @@ const Landing2 = () => {
                   className="text-white text-[1.5rem] sm:text-[2rem] md:text-[2.4rem] leading-none text-center"
                 >
                   <span className="italic text-gray-500">
-                    I am a developer specializing
-                    <br />in ML systems & product engineering
+                    We are a technology company
+                    <br />focused on software &amp; engineering
                   </span>
                   <span className="text-[#1a0a14]">
                     {" "}
-                    driven <br /> by precision & intelligence
+                    driven <br /> by architecture &amp; execution
                   </span>
                 </p>
               </div>
@@ -157,10 +157,10 @@ const Landing2 = () => {
                   className="text-white text-[1.5rem] sm:text-[2rem] md:text-[2.4rem] leading-none text-center"
                 >
                   <span className="italic text-gray-500">
-                    crafting intelligent systems & solving hard problems
+                    combining software, AI, IoT &amp; cloud
                   </span>
                   <span className="text-[#1a0a14]">
-                    <br /> that balance scalability, clarity & impact
+                    <br /> to solve practical problems &amp; build products
                   </span>
                 </p>
               </div>

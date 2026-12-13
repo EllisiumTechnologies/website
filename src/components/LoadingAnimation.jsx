@@ -1,5 +1,5 @@
 /**
- * LOADING SCREEN — Manish Kumar Portfolio
+ * LOADING SCREEN — Ellisium Technologies
  * White bg · Name center · % counter bottom-right
  * Diagonal polygon wipe open/close
  */
@@ -129,14 +129,14 @@ export default function LoadingScreen({ onComplete, shouldClose = false }) {
           ))}
 
           {/* corners */}
-          <motion.span style={{ ...CORNER, top: '32px', left: '30px' }} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0, duration: 0.5 }}>Manish Kumar</motion.span>
-          <motion.span style={{ ...CORNER, top: '32px', right: '40px' }} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0, duration: 0.5 }}>2025</motion.span>
-          <motion.span style={{ ...CORNER, bottom: '38px', left: '40px' }} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0, duration: 0.5 }}>Portfolio</motion.span>
+          <motion.span style={{ ...CORNER, top: '32px', left: '30px' }} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0, duration: 0.5 }}>Ellisium Technologies</motion.span>
+          <motion.span style={{ ...CORNER, top: '32px', right: '40px' }} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0, duration: 0.5 }}>2026</motion.span>
+          <motion.span style={{ ...CORNER, bottom: '38px', left: '40px' }} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0, duration: 0.5 }}>ellisiumtechnologies.in</motion.span>
 
           {/* CENTER NAME */}
           <div style={{ position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', userSelect: 'none' }}>
-            <NameRow text="Manish" serif={false} startDelay={0.38} />
-            <NameRow text="Kumar"  serif={true}  startDelay={0.55} />
+            <NameRow text="Ellisium" serif={false} startDelay={0.38} />
+            <NameRow text="Tech"  serif={true}  startDelay={0.55} />
 
             <motion.div
               style={{ height: '1px', backgroundColor: 'rgba(10,10,10,0.1)', marginTop: '22px' }}

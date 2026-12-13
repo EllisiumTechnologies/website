@@ -4,39 +4,39 @@ import { useEffect, useRef, useState } from "react";
 const PILLARS = [
   {
     number: "01",
-    title: "ENGINEERING",
-    text: "I design dependable software by understanding the product, choosing practical tools, and keeping implementations clear and maintainable.",
-    tag: "Software Craft",
+    title: "SOFTWARE & AI",
+    text: "Custom websites, full-stack and mobile apps, SaaS platforms, AI-enabled systems, speech-to-text transcription and workflow automation.",
+    tag: "Digital Products",
   },
   {
     number: "02",
-    title: "INTELLIGENCE",
-    text: "Building systems that think. From linear regression to LangChain agents, I engineer AI that solves real-world problems at scale.",
-    tag: "ML & AI",
+    title: "IoT & HARDWARE",
+    text: "ESP32 and Arduino-based systems, embedded development, sensor monitoring, connected devices, prototyping kits and PCB manufacturing.",
+    tag: "Embedded Systems",
   },
   {
     number: "03",
-    title: "CRAFT",
-    text: "Clean code is not just functional — it's a statement. Every line I write is intentional, maintainable, and built to last.",
-    tag: "Code Quality",
+    title: "CLOUD & INFRA",
+    text: "Cloud deployment, AWS and object storage, Linux/VPS administration, backend infrastructure, databases and ongoing maintenance.",
+    tag: "Infrastructure",
   },
   {
     number: "04",
-    title: "SCALE",
-    text: "Systems that grow with demand. From database design to distributed architectures, I build for the next million users.",
-    tag: "System Design",
+    title: "CONSULTING",
+    text: "Product planning, solution architecture, technical roadmaps, system design and clearly owned development scopes.",
+    tag: "Architecture",
   },
 ];
 
 const PROCESS_STEPS = [
-  { step: "ANALYZE", desc: "Understand the product goals, constraints, and real-world requirements." },
-  { step: "ARCHITECT", desc: "Design the system. Choose models, architecture, and frameworks that fit." },
-  { step: "BUILD", desc: "Write clear, maintainable code. From applications to ML pipelines, every detail matters." },
-  { step: "OPTIMIZE", desc: "Iterate and refine. Profile, test, and scale for production-grade performance." },
+  { step: "ARCHITECT", desc: "Architecture before implementation, with clearly owned development scopes and technical roadmaps." },
+  { step: "CONTRACT", desc: "Documented API contracts and modular code designed for clarity, collaboration and maintainability." },
+  { step: "BUILD", desc: "Three-person full-stack team with ~10 projects delivered, using AI-assisted tools in the engineering workflow." },
+  { step: "SHIP", desc: "Testing, production readiness, cloud deployment and ongoing application support." },
 ];
 
 const CORE_BELIEF =
-  "I believe thoughtful engineering turns ideas into useful products. Every line of code is a decision, every model a hypothesis, and every system a testament to logical thinking meeting real-world impact.";
+  "Ellisium Technologies aims to grow into a broad technology engineering company — combining software, AI, connected hardware and cloud infrastructure to solve practical problems and build useful digital products, balancing client services with proprietary solutions.";
 
 /* ─── component ─────────────────────────────────── */
 export default function MyPhilosophy() {
@@ -409,7 +409,7 @@ export default function MyPhilosophy() {
                   fontWeight: 400,
                   letterSpacing: "0.02em",
                 }}>
-                  {splitChars("MY")}
+                  {splitChars("OUR")}
                 </div>
               
               </div>
@@ -512,7 +512,7 @@ export default function MyPhilosophy() {
                 display: "flex", alignItems: "center", gap: 10,
               }}>
                 <div style={{ width: 24, height: 1, background: "#d4607a" }} />
-                PERSONAL CREDO
+                OUR VISION
               </div>
             </div>
 
@@ -520,7 +520,7 @@ export default function MyPhilosophy() {
 
             {/* ── process steps ── */}
             <div style={{ marginBottom: 48 }}>
-              <div className="phv3-label">My Process</div>
+              <div className="phv3-label">Delivery Approach</div>
               <div
                 ref={processRef}
                 style={{ display: "flex", flexDirection: "column", gap: 20 }}
@@ -555,7 +555,7 @@ export default function MyPhilosophy() {
           gap: window.innerWidth < 768 ? 8 : 0,
         }}>
           <span style={{ fontFamily: 'PPEditorialNew', fontSize: 10, letterSpacing: "0.15em", color: "rgba(26,10,20,0.28)" }}>
-            DESIGN × CRAFT × PURPOSE
+            SOFTWARE × AI × IoT × ENGINEERING
           </span>
           <div style={{ display: "flex", gap: 6 }}>
             {[...Array(4)].map((_, i) => (

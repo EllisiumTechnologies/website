@@ -9,9 +9,7 @@ const WavyBadge = ({ size = 130, delay = 0 }) => {
   const id = `wavy-${delay}-${size}`;
   
   const openGmailCompose = () => {
-    const subject = encodeURIComponent('Project Inquiry');
-    const body = encodeURIComponent('Hi Manish,\n\nI would like to discuss a project opportunity with you.\n\nBest regards');
-    window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=manishkumar925657@gmail.com&su=${subject}&body=${body}`, '_blank');
+    window.open('https://ellisiumtechnologies.in', '_blank', 'noopener,noreferrer');
   };
 
   return (
@@ -248,16 +246,16 @@ const Footer = () => {
         <h2 style={{ fontFamily: "Compacta" }} className="text-4xl font-bold text-white mb-3">
           LET'S CONNECT
         </h2>
-        <p className="text-gray-300 text-sm mb-6">Have an interesting ML or software project? Let's talk!</p>
+        <p className="text-gray-300 text-sm mb-6">Need custom software, AI, IoT or consulting? Let's talk!</p>
         <motion.a
-          href="https://mail.google.com/mail/?view=cm&fs=1&to=manishkumar925657@gmail.com&su=Project%20Inquiry&body=Hi%20Manish%2C%0A%0AI%20would%20like%20to%20discuss%20a%20project%20opportunity%20with%20you.%0A%0ABest%20regards"
+          href="https://ellisiumtechnologies.in"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-block px-6 py-3 bg-linear-to-r from-pink-500 to-pink-600 text-white font-semibold rounded-lg hover:shadow-lg transition-shadow"
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
         >
-          Send Email
+          Visit Website
         </motion.a>
       </div>
 
@@ -265,20 +263,19 @@ const Footer = () => {
       <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 md:gap-8 py-6 md:py-8 px-4 md:px-[clamp(20px,5vw,60px)]">
         {/* Socials */}
         <div className="flex gap-6 md:gap-[clamp(24px,5vw,60px)]">
-          <div className="flex flex-col gap-3 md:gap-4">
-            <SocialLink num={1} label="Twitter" href="https://x.com/manishkuma56415" delay={0.1} />
-            <SocialLink num={2} label="Linked In" href="https://www.linkedin.com/in/manish-kumar-765745317/" delay={0.15} />
+          <div className="flex flex-col gap-3">
+            <SocialLink num={1} label="Home" href="#home" delay={0.1} />
+            <SocialLink num={2} label="About" href="#about" delay={0.15} />
           </div>
           <div className="flex flex-col gap-3">
-            <SocialLink num={3} label="Home" href="#home" delay={0.2} />
-            <SocialLink num={4} label="About" href="#about" delay={0.25} />
-            <SocialLink num={5} label="Work" href="#work" delay={0.3} />
+            <SocialLink num={3} label="Work" href="#work" delay={0.2} />
+            <SocialLink num={4} label="Website" href="https://ellisiumtechnologies.in" delay={0.25} />
           </div>
         </div>
 
         {/* CTAs */}
         <div className="flex flex-wrap items-center gap-2 md:gap-3">
-          <FillButton href="https://mail.google.com/mail/?view=cm&fs=1&to=manishkumar925657@gmail.com&su=Project%20Inquiry&body=Hi%20Manish%2C%0A%0AI%20would%20like%20to%20discuss%20a%20project%20opportunity%20with%20you.%0A%0ABest%20regards" target="_blank" rel="noopener noreferrer">Send a project inquiry</FillButton>
+          <FillButton href="https://ellisiumtechnologies.in" target="_blank" rel="noopener noreferrer">Visit ellisiumtechnologies.in</FillButton>
           <FillButton href="#" arrow>Scroll back to top</FillButton>
           <ScrollTopBtn />
         </div>
@@ -288,7 +285,7 @@ const Footer = () => {
       <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 md:gap-6 py-6 md:py-8 px-4 md:px-[clamp(20px,5vw,60px)] text-xs md:text-sm">
         {/* Left */}
         <p className="text-[0.65rem] md:text-[0.75rem] uppercase tracking-widest text-gray-400 leading-relaxed m-0" style={{ fontFamily: "'DM Sans',sans-serif" }}>
-          © 2026 Manish Kumar, All Rights Reserved<br />
+          © 2026 Ellisium Technologies, All Rights Reserved<br />
           <motion.a href="#" className="text-gray-400 underline hover:text-amber-400" style={{ textUnderlineOffset: 3 }} whileHover={{ color: "#fbbf24" }}></motion.a>
         </p>
 
@@ -297,12 +294,12 @@ const Footer = () => {
           <svg width="150" height="45" viewBox="0 0 120 36" style={{ overflow: "visible" }}>
             <defs><path id="arc-mk" d="M 10,34 A 55,55 0 0,1 110,34" /></defs>
             <text fontSize="6" fill="#9ca3af" letterSpacing="2.2" fontFamily="sans-serif" textAnchor="middle">
-              <textPath href="#arc-mk" startOffset="50%">DESIGNED AND CODED BY</textPath>
+              <textPath href="#arc-mk" startOffset="50%">ENGINEERING TECHNOLOGY</textPath>
             </text>
           </svg>
           <Sparkle style={{ marginTop: 0, transform: "scale(1.3)" }} />
           <p className="text-[2.2rem] uppercase tracking-wider text-white m-0 leading-tight" style={{ fontFamily: "'Bebas Neue',sans-serif" }}>
-            MANISH KUMAR
+            ELLISIUM
           </p>
           <svg width="160" height="12" viewBox="0 0 130 10" fill="none" style={{ marginTop: 4 }}>
             <path d="M0 5 Q22 0 44 5 Q66 10 88 5 Q110 0 130 5" stroke="#4b5563" strokeWidth="1" fill="none" />
@@ -311,7 +308,7 @@ const Footer = () => {
 
         {/* Right */}
         <p className="text-[0.75rem] uppercase tracking-widest text-gray-400 leading-relaxed m-0 text-right" style={{ fontFamily: "'DM Sans',sans-serif" }}>
-          Purely Hand–Coded, With Logic &amp; Passion<br />
+          ellisiumtechnologies.in<br />
           <motion.button 
             onClick={() => navigate('/tetris')}
             className="text-gray-400 underline hover:text-amber-400 bg-none border-none cursor-pointer p-0" 
